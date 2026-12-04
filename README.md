@@ -1,4 +1,11 @@
 # FPGA Order-Book Trade-off Evaluation  Report
+## Technology Stack
+
+![HDL/Verilog](https://img.shields.io/badge/HDL-Verilog-8A2BE2)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![FPGA Synthesis](https://img.shields.io/badge/FPGA-Synthesis-555555)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 
 **Overall Gate Status**: PASS
 **Generated**: `2026-12-03 23:43:17 UTC` | **Git Hash**: `uninitialized (no .git)` | **Seed**: `42` | **Config SHA-256**: `3e7c620f721a`
